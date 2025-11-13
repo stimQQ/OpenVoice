@@ -11,3 +11,8 @@ examples*
 build
 *.egg-info/
 *.zip
+
+# Test outputs
+demo_data/
+outputs_v2_test/
+processed/
